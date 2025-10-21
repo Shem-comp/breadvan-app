@@ -1,4 +1,4 @@
-# BrreadVanApp
+# BreadVanApp
 
 A flask MVC app for a bread van to notify streets when it will be passing through.
 
